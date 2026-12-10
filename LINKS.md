@@ -1,60 +1,65 @@
 # Links for all apps
 
-Single source of truth for store, privacy, support and website URLs. The app code lives in private repos (`JewelCascade`, `OilGasCalculator-App`, `CourierField`, `RogueAvenue`).
+Single source of truth for store, privacy, support and website URLs. App code lives in private repos (`JewelCascade`, `OilGasCalculator`, `CourierField`, `RogueAvenue`).
 
-**Do not rename the folders in this repo and do not delete it.** The store listings point to `https://hakeemo91.github.io/<folder>/`. `app-ads.txt` must stay at the repo root.
+Since 2026-12-10 this repo uses **one folder per app**. `app-ads.txt` must stay at the repo root.
 
-Legend: ✅ = fetched and confirmed live (2026-12-10, Asia/Riyadh). ⚠️ = unverified / not found. Nothing is guessed.
+> **Action needed:** update the store listings to the new URLs: App Store Connect (privacy policy URL and support URL) and Play Console (privacy policy). The old folders now contain redirect stubs only; once every store listing uses the new URLs, the old-URL stubs (`Jewel-Cascade/`, `Jewel-Cascade-Policy/`, `Oil-Gas-Calculator/`, `Oil-Gas-Calculator-Policy/`, `Oil-Gas-Calculator-Support/`, `courier-field-privacy/`) can be removed.
 
-Account-wide: ✅ app-ads.txt https://hakeemo91.github.io/app-ads.txt (AdMob)
+Account-wide: app-ads.txt https://hakeemo91.github.io/app-ads.txt (AdMob)
 
 ---
 
 ## Jewel Cascade (iOS + Android)
 
-| Item | URL | Status |
-|---|---|---|
-| Apple App Store | https://apps.apple.com/us/app/jewel-cascade/id6802030286 | ✅ live (v1.1 since Dec 1, 2026) |
-| Google Play, package `com.mahmoud.magicjewelry` | https://play.google.com/store/apps/details?id=com.mahmoud.magicjewelry | ⚠️ HTTP 404: Android build still in closed testing, production access pending |
-| Privacy policy | https://hakeemo91.github.io/Jewel-Cascade-Policy/ | ✅ |
-| App website | https://hakeemo91.github.io/Jewel-Cascade/ | ✅ |
+| Item | URL |
+|---|---|
+| App page | https://hakeemo91.github.io/jewel-cascade/ |
+| Privacy policy | https://hakeemo91.github.io/jewel-cascade/privacy/ |
+| Apple App Store | https://apps.apple.com/us/app/jewel-cascade/id6802030286 (live) |
+| Google Play, `com.mahmoud.magicjewelry` | https://play.google.com/store/apps/details?id=com.mahmoud.magicjewelry (closed testing; production pending) |
 
-Contact in the policy: mahmoud.ahakeem@gmail.com
-
----
+Contact: mahmoud.ahakeem@gmail.com
 
 ## Oil & Gas Calculator (iOS, Android + Huawei, Windows)
 
-| Item | URL | Status |
-|---|---|---|
-| Google Play, package `com.mahmoud.swtcalculator` | https://play.google.com/store/apps/details?id=com.mahmoud.swtcalculator | ⚠️ HTTP 200 but page title unreadable: likely live, not confirmed |
-| Apple App Store, bundle `com.mahmoud.SWT-Calculator` | n/a | ⚠️ URL not found in any repo file; add the id when known |
-| Microsoft Store (Windows) | n/a | ⚠️ not found; add when known |
-| Huawei AppGallery (uses the Android build) | n/a | ⚠️ not found; add when known |
-| Privacy policy | https://hakeemo91.github.io/Oil-Gas-Calculator-Policy/ | ✅ |
-| Support | https://hakeemo91.github.io/Oil-Gas-Calculator-Support/ | ✅ |
-| App website | https://hakeemo91.github.io/Oil-Gas-Calculator/ | ✅ (screenshots now stored in the same folder) |
+| Item | URL |
+|---|---|
+| App page | https://hakeemo91.github.io/oil-gas-calculator/ |
+| Privacy policy | https://hakeemo91.github.io/oil-gas-calculator/privacy/ |
+| Support | https://hakeemo91.github.io/oil-gas-calculator/support/ |
+| Google Play, `com.mahmoud.swtcalculator` | https://play.google.com/store/apps/details?id=com.mahmoud.swtcalculator |
+| Apple App Store, `com.mahmoud.SWT-Calculator` | not yet recorded |
+| Microsoft Store / Huawei AppGallery | not yet recorded |
 
-Contact in the pages: mahmoud.ahakeem@icloud.com
-
----
+Contact: mahmoud.ahakeem@icloud.com
 
 ## Courier Field (Android, Unity)
 
-| Item | URL | Status |
-|---|---|---|
-| Google Play, package `com.pokoparcel.courierfield` | https://play.google.com/store/apps/details?id=com.pokoparcel.courierfield | ⚠️ HTTP 404: not public yet |
-| Closed-test opt-in link (from a repo file) | https://play.google.com/apps/testing/com.pokoparcel.courierfield | ⚠️ not fetched (needs a signed-in tester) |
-| Privacy policy | https://hakeemo91.github.io/courier-field-privacy/ | ✅ |
+| Item | URL |
+|---|---|
+| App page | https://hakeemo91.github.io/courier-field/ |
+| Privacy policy | https://hakeemo91.github.io/courier-field/privacy/ |
+| Google Play, `com.pokoparcel.courierfield` | https://play.google.com/store/apps/details?id=com.pokoparcel.courierfield (not public yet) |
+| Closed-test opt-in | https://play.google.com/apps/testing/com.pokoparcel.courierfield |
 
-Contact in the policy: mahmoud.ahakeem@gmail.com
-
----
+Contact: mahmoud.ahakeem@gmail.com
 
 ## Rogue Avenue (iOS, Unity)
 
-| Item | URL | Status |
-|---|---|---|
-| Apple App Store | n/a | ⚠️ none found; game appears unpublished |
-| Google Play, `com.mahmoud.rogueavenue` | n/a | ⚠️ HTTP 404 |
-| Privacy policy / support | n/a | ⚠️ none exists yet; create a folder here (e.g. `Rogue-Avenue-Policy/`) before App Store submission |
+No store listing or pages yet. Create `rogue-avenue/` and `rogue-avenue/privacy/` here before App Store submission.
+
+---
+
+## Old URL → new URL
+
+| Old URL (redirect stub) | New URL |
+|---|---|
+| https://hakeemo91.github.io/Jewel-Cascade/ | https://hakeemo91.github.io/jewel-cascade/ |
+| https://hakeemo91.github.io/Jewel-Cascade-Policy/ | https://hakeemo91.github.io/jewel-cascade/privacy/ |
+| https://hakeemo91.github.io/Oil-Gas-Calculator/ | https://hakeemo91.github.io/oil-gas-calculator/ |
+| https://hakeemo91.github.io/Oil-Gas-Calculator-Policy/ | https://hakeemo91.github.io/oil-gas-calculator/privacy/ |
+| https://hakeemo91.github.io/Oil-Gas-Calculator-Support/ | https://hakeemo91.github.io/oil-gas-calculator/support/ |
+| https://hakeemo91.github.io/courier-field-privacy/ | https://hakeemo91.github.io/courier-field/privacy/ |
+
+Old screenshot paths (`/Oil-Gas-Calculator/*.jpeg`) are kept as copies so any external link to them still works.
