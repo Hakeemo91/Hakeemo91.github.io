@@ -4,7 +4,7 @@ Single source of truth for store, privacy, support and website URLs. App code li
 
 Since 2026-12-10 this repo uses **one folder per app**. `app-ads.txt` must stay at the repo root.
 
-> **Action needed:** update the store listings to the new URLs: App Store Connect (privacy policy URL and support URL) and Play Console (privacy policy). The old folders now contain redirect stubs only; once every store listing uses the new URLs, the old-URL stubs (`Jewel-Cascade/`, `Jewel-Cascade-Policy/`, `Oil-Gas-Calculator/`, `Oil-Gas-Calculator-Policy/`, `Oil-Gas-Calculator-Support/`, `courier-field-privacy/`) can be removed.
+> **Action needed:** update the store listings to the new URLs: App Store Connect (privacy policy URL and support URL) and Play Console (privacy policy). The old URLs are kept alive by `redirect_from:` entries in the YAML front matter at the top of each new page's `index.html` (built by the `jekyll-redirect-from` plugin). Once every store listing uses the new URLs, those `redirect_from` lines can be removed.
 
 Account-wide: app-ads.txt https://hakeemo91.github.io/app-ads.txt (AdMob)
 
@@ -51,15 +51,13 @@ No store listing or pages yet. Create `rogue-avenue/` and `rogue-avenue/privacy/
 
 ---
 
-## Old URL → new URL
+## Old URL → new URL (redirects in front matter)
 
-| Old URL (redirect stub) | New URL |
-|---|---|
-| https://hakeemo91.github.io/Jewel-Cascade/ | https://hakeemo91.github.io/jewel-cascade/ |
-| https://hakeemo91.github.io/Jewel-Cascade-Policy/ | https://hakeemo91.github.io/jewel-cascade/privacy/ |
-| https://hakeemo91.github.io/Oil-Gas-Calculator/ | https://hakeemo91.github.io/oil-gas-calculator/ |
-| https://hakeemo91.github.io/Oil-Gas-Calculator-Policy/ | https://hakeemo91.github.io/oil-gas-calculator/privacy/ |
-| https://hakeemo91.github.io/Oil-Gas-Calculator-Support/ | https://hakeemo91.github.io/oil-gas-calculator/support/ |
-| https://hakeemo91.github.io/courier-field-privacy/ | https://hakeemo91.github.io/courier-field/privacy/ |
-
-Old screenshot paths (`/Oil-Gas-Calculator/*.jpeg`) are kept as copies so any external link to them still works.
+| Old URL | New URL | Redirect defined in |
+|---|---|---|
+| https://hakeemo91.github.io/Jewel-Cascade/ | https://hakeemo91.github.io/jewel-cascade/ | `jewel-cascade/index.html` |
+| https://hakeemo91.github.io/Jewel-Cascade-Policy/ | https://hakeemo91.github.io/jewel-cascade/privacy/ | `jewel-cascade/privacy/index.html` |
+| https://hakeemo91.github.io/Oil-Gas-Calculator/ | https://hakeemo91.github.io/oil-gas-calculator/ | `oil-gas-calculator/index.html` |
+| https://hakeemo91.github.io/Oil-Gas-Calculator-Policy/ | https://hakeemo91.github.io/oil-gas-calculator/privacy/ | `oil-gas-calculator/privacy/index.html` |
+| https://hakeemo91.github.io/Oil-Gas-Calculator-Support/ | https://hakeemo91.github.io/oil-gas-calculator/support/ | `oil-gas-calculator/support/index.html` |
+| https://hakeemo91.github.io/courier-field-privacy/ | https://hakeemo91.github.io/courier-field/privacy/ | `courier-field/privacy/index.html` |
